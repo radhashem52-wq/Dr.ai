@@ -127,6 +127,10 @@ No license specified. Please add one (e.g., MIT) if the project is
 shared publicly.
 
 ------------------------------------------------------------------------
+##APPLICTION LINK
 
+https://loquacious-sprite-9a15fa.netlify.app
+
+-------------------------------------------------------------------------
 **Author:** To be added\
 **Last Updated:** 2025
