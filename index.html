@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>DR AI | ارزیابی آزمایشی</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-mark">DR</div>
+      <div><p class="eyebrow">پروژه هوش مصنوعی</p><h1>DR AI</h1></div>
+      <span class="status"><i></i> مدل محلی</span>
+    </header>
+
+    <section class="intro">
+      <div class="intro-copy">
+        <span class="kicker">تحلیل داده‌محور</span>
+        <h2>ارزیابی آزمایشی<br><em>سطح افسردگی</em></h2>
+        <p>اطلاعات را وارد کنید تا مدل آموزش‌دیده روی دیتاست پروژه، خروجی سه‌کلاسه خود را نمایش دهد.</p>
+      </div>
+      <div class="orb" aria-hidden="true"><span>AI</span></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading">
+        <div><span class="step">01 / INPUT</span><h3>اطلاعات ورودی</h3></div>
+        <span class="count">۱۱ ویژگی</span>
+      </div>
+      <form id="prediction-form">
+        <div id="fields" class="fields"></div>
+        <p class="form-note">سطح‌ها فقط نام نمایشی برای کدهای عددی مدل هستند. نگاشت مجرد/متأهل به کدهای ۰ و ۱ هنوز باید با راهنمای دیتاست تأیید شود. دیتاست آموزشی برای تعداد فرزند فقط مقادیر ۰ تا ۳ را دارد؛ مقادیر بالاتر از ۳ خارج از دامنه آموزش‌اند.</p>
+        <button id="submit-btn" type="submit"><span>تحلیل با مدل هوش مصنوعی</span><b>←</b></button>
+      </form>
+    </section>
+
+    <section id="result" class="panel result-panel" hidden aria-live="polite">
+      <div class="panel-heading">
+        <div><span class="step">02 / RESULT</span><h3>خروجی مدل</h3></div>
+        <span class="result-chip">پیش‌بینی آزمایشی</span>
+      </div>
+      <div class="prediction">
+        <div><span class="muted">کلاس پیش‌بینی‌شده</span><h2 id="class-name">—</h2></div>
+        <div class="class-number" id="class-number">—</div>
+      </div>
+      <div class="prob-title"><strong>احتمال‌های خروجی مدل</strong><span>مجموع ≈ ۱۰۰٪</span></div>
+      <div id="probabilities" class="probabilities"></div>
+      <p id="input-warning" class="disclaimer" hidden>توجه: تعداد فرزند واردشده بیشتر از محدوده موجود در داده‌های آموزشی (۰ تا ۳) است؛ بنابراین این پیش‌بینی قابل اتکا نیست.</p>
+      <p class="disclaimer">برچسب‌های خوب/متوسط/بد مطابق فرض «کلاس ۰=پایین، ۱=متوسط، ۲=بالا» در نمودار نوت‌بوک به وضعیت افسردگی تعبیر شده‌اند؛ این تعبیر باید با مستندات دیتاست تأیید شود. این خروجی تشخیص پزشکی نیست. برای نگرانی‌های مربوط به سلامت روان، با متخصص واجد صلاحیت صحبت کنید.</p>
+    </section>
+
+    <footer><span>DR AI · نسخه آزمایشی</span><span id="model-status">در حال بارگذاری مدل…</span></footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>

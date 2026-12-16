@@ -1,0 +1,202 @@
+[
+  {
+    "key": "1.Gender",
+    "label": "جنسیت",
+    "type": "select",
+    "options": [
+      {
+        "value": 0,
+        "label": "ماده"
+      },
+      {
+        "value": 1,
+        "label": "نر"
+      }
+    ]
+  },
+  {
+    "key": "2.level",
+    "label": "سطح شغلی یا تحصیلات",
+    "type": "select",
+    "options": [
+      {
+        "value": 0,
+        "label": "۰ — پایین‌ترین"
+      },
+      {
+        "value": 1,
+        "label": "۱ — پایین"
+      },
+      {
+        "value": 2,
+        "label": "۲ — متوسط"
+      },
+      {
+        "value": 3,
+        "label": "۳ — بالا"
+      },
+      {
+        "value": 4,
+        "label": "۴ — بالاترین"
+      }
+    ]
+  },
+  {
+    "key": "3. job",
+    "label": "سطح نوع شغل",
+    "type": "select",
+    "options": [
+      {
+        "value": 0,
+        "label": "سطح 1"
+      },
+      {
+        "value": 1,
+        "label": "سطح 2"
+      },
+      {
+        "value": 2,
+        "label": "سطح 3"
+      },
+      {
+        "value": 3,
+        "label": "سطح 4"
+      },
+      {
+        "value": 4,
+        "label": "سطح 5"
+      },
+      {
+        "value": 5,
+        "label": "سطح 6"
+      }
+    ]
+  },
+  {
+    "key": "4.Age",
+    "label": "سن",
+    "type": "number",
+    "min": 18,
+    "max": 100,
+    "step": 1
+  },
+  {
+    "key": "5. marrid",
+    "label": "وضعیت تأهل",
+    "type": "select",
+    "options": [
+      {
+        "value": 0,
+        "label": "مجرد"
+      },
+      {
+        "value": 1,
+        "label": "متأهل"
+      }
+    ]
+  },
+  {
+    "key": "6. child",
+    "label": "تعداد فرزند",
+    "type": "number",
+    "min": 1,
+    "max": 10,
+    "step": 1,
+    "default": 1
+  },
+  {
+    "key": "7.sport",
+    "label": "سطح ورزش",
+    "type": "select",
+    "options": [
+      {
+        "value": 0,
+        "label": "سطح 1"
+      },
+      {
+        "value": 1,
+        "label": "سطح 2"
+      },
+      {
+        "value": 2,
+        "label": "سطح 3"
+      }
+    ]
+  },
+  {
+    "key": "8.music",
+    "label": "سطح موسیقی",
+    "type": "select",
+    "options": [
+      {
+        "value": 0,
+        "label": "سطح 1"
+      },
+      {
+        "value": 1,
+        "label": "سطح 2"
+      },
+      {
+        "value": 2,
+        "label": "سطح 3"
+      }
+    ]
+  },
+  {
+    "key": "9.Faith",
+    "label": "سطح ایمان",
+    "type": "select",
+    "options": [
+      {
+        "value": 0,
+        "label": "سطح 1"
+      },
+      {
+        "value": 1,
+        "label": "سطح 2"
+      },
+      {
+        "value": 2,
+        "label": "سطح 3"
+      }
+    ]
+  },
+  {
+    "key": "10.Travel",
+    "label": "سفر",
+    "type": "select",
+    "options": [
+      {
+        "value": 0,
+        "label": "کد 0"
+      },
+      {
+        "value": 1,
+        "label": "کد 1"
+      },
+      {
+        "value": 2,
+        "label": "کد 2"
+      }
+    ]
+  },
+  {
+    "key": "11.mali",
+    "label": "سطح وضعیت مالی",
+    "type": "select",
+    "options": [
+      {
+        "value": 0,
+        "label": "سطح 1"
+      },
+      {
+        "value": 1,
+        "label": "سطح 2"
+      },
+      {
+        "value": 2,
+        "label": "سطح 3"
+      }
+    ]
+  }
+]
